@@ -18,3 +18,5 @@ So if you're looking for a minimalistic, clean, and performant theme for your bl
 <Action>
     <Button href="https://github.com/lemmon/tablog-svelte">Download Tablog</Button>
 </Action>
+
+Prefer a CMS? Tablog is also available [for Kirby](https://tablo.supply/themes/tablog).

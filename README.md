@@ -4,6 +4,8 @@ A minimalist blog theme for SvelteKit. Write posts in Markdown, deploy anywhere.
 
 [Live demo](https://tablogdemo.vercel.app)
 
+Prefer a CMS? Tablog is also available [for Kirby](https://tablo.supply/themes/tablog).
+
 ## Features
 
 - Markdown posts and pages with Svelte components ([mdsvex](https://mdsvex.pngwn.io))
