@@ -2,10 +2,19 @@
 	"plugins": [
 		"prettier-plugin-svelte",
 		"prettier-plugin-packagejson",
-		"prettier-plugin-tailwindcss"
+		"prettier-plugin-tailwindcss",
+		"@mdsvex/prettier-plugin"
 	],
 	"useTabs": true,
 	"singleQuote": true,
 	"printWidth": 100,
-	"tailwindStylesheet": "./src/css/index.css"
+	"tailwindStylesheet": "./src/css/index.css",
+	"overrides": [
+		{
+			"files": "content/**/*.md",
+			"options": {
+				"parser": "mdsvex"
+			}
+		}
+	]
 }

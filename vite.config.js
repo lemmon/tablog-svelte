@@ -7,14 +7,12 @@ import { defineConfig } from 'vite';
 export default defineConfig({
 	plugins: [
 		tailwindcss(),
+		mdsvex({
+			extensions: ['.md', '.svx'],
+			smart_punctuation: true,
+		}),
 		sveltekit({
 			adapter: adapter(),
-			extensions: ['.svelte', '.md', '.svx'],
-			preprocess: [
-				mdsvex({
-					extensions: ['.md', '.svx'],
-				}),
-			],
 		}),
 	],
 });

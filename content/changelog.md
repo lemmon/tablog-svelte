@@ -8,6 +8,7 @@ Stay updated with the latest changes and improvements to the Tablog SvelteKit th
 ## December 2026
 
 - Updated dependencies, including adapter-auto 10
+- mdsvex 1.0 with Penguin-Flavoured Markdown
 
 ## October 2026
 

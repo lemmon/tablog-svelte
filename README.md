@@ -8,7 +8,7 @@ Prefer a CMS? Tablog is also available [for Kirby](https://tablo.supply/themes/t
 
 ## Features
 
-- Markdown posts and pages with Svelte components ([mdsvex](https://mdsvex.pngwn.io))
+- Markdown posts and pages with Svelte components ([mdsvex](https://mdsvex.pngwn.at))
 - Tags, authors, pinned posts and drafts
 - RSS feed, Open Graph cards and automatic dark mode
 - Styled with Tailwind CSS
@@ -26,7 +26,7 @@ npm run dev
 
 ## Content
 
-Posts and pages are Markdown files in `content/`. The file name becomes the URL.
+Posts and pages are Markdown files in `content/`. The file name becomes the URL. mdsvex reads them as [Penguin-Flavoured Markdown](https://mdsvex.pngwn.at/docs), which differs from CommonMark in places: bold is `*bold*` and italics are `_italics_`.
 
 ```md
 ---

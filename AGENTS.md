@@ -2,7 +2,7 @@
 
 Tablog is a minimalist SvelteKit blog theme. People clone it as a starter, so keep the code simple and readable.
 
-- Content is Markdown in `content/`, processed by mdsvex. Loading logic lives in `src/lib/content.js`.
+- Content is Penguin-Flavoured Markdown (PFM) in `content/`, processed by mdsvex 1.x: `*bold*`, `_italics_`. Prettier formats it with `@mdsvex/prettier-plugin`. Loading logic lives in `src/lib/content.js`.
 - SvelteKit 3: config goes into `sveltekit({...})` in `vite.config.js`. There is no `svelte.config.js`.
 - Import with `#lib/...` (include the file extension) and site settings with `#config`. `$lib` is not available.
 - Wrap internal links in `resolve()` from `$app/paths`.

@@ -71,5 +71,9 @@ function parseTags(tags) {
 }
 
 function createDescription(html) {
-	return html.split('\n')[0].replace(/<.+?>/g, '');
+	for (const [, paragraph] of html.matchAll(/<p>(.*?)<\/p>/gs)) {
+		const text = paragraph.replace(/<.+?>/g, '').trim();
+		if (text) return text;
+	}
+	return '';
 }
