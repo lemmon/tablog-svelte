@@ -5,6 +5,10 @@ description: Stay updated with the latest changes and improvements to the Tablog
 
 Stay updated with the latest changes and improvements to the Tablog SvelteKit theme. Explore new features, bug fixes, and enhancements.
 
+## December 2026
+
+- Updated dependencies, including adapter-auto 10
+
 ## October 2026
 
 - SvelteKit 3

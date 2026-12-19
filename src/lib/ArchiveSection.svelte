@@ -13,9 +13,9 @@
 </script>
 
 <section class="py-8">
-	<Header
-		>{#if header}{@render header()}{:else}{config.archiveTitle}{/if}</Header
-	>
+	<Header>
+		{#if header}{@render header()}{:else}{config.archiveTitle}{/if}
+	</Header>
 	<div class="px-4 py-7 md:px-8">
 		<ul class="space-y-2 text-metadata sm:space-y-0">
 			{#each posts as item (item.id)}
@@ -29,9 +29,9 @@
 							<span class="underline sm:flex-1">{item.title}</span>
 						</span>
 						<span class="mt-3 min-w-4 flex-1 border-b border-dashed pt-0.5 text-current/20"></span>
-						<span class="whitespace-nowrap text-current/60 sm:text-current"
-							>{format(new Date(item.date), config.dateFormat)}</span
-						>
+						<span class="whitespace-nowrap text-current/60 sm:text-current">
+							{format(new Date(item.date), config.dateFormat)}
+						</span>
 					</a>
 				</li>
 			{/each}
